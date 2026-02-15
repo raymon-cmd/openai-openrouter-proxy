@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+.env
+.env.local
+.git
+.gitignore
+README.md
+CONTRIBUTING.md
+DEPLOYMENT.md
+example.js
+example.py
+examples/
+.vscode
+.idea
+*.md
